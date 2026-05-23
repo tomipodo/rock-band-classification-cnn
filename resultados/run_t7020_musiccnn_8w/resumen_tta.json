@@ -1,0 +1,6 @@
+{
+  "voto_duro_orig": 0.5759493670886076,
+  "soft_voting_orig": 0.5569620253164557,
+  "soft_voting_tta_total_windows": 24,
+  "soft_voting_tta": 0.5569620253164557
+}

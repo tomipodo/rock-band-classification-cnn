@@ -1,0 +1,51 @@
+# Audio y espectrogramas (cualquier carpeta)
+data/raw/**/*
+data/**/*.npy
+data/spectrograms*/
+
+# Manifest sensible / generado
+data/manifest/cookies.txt
+data/manifest/*.cookies
+data/manifest/*cookies*
+data/manifest/canciones_descargadas.csv
+data/manifest/errores*.csv
+data/manifest/logs/
+
+# Pruebas ad-hoc
+pruebas/canciones/**/*
+!pruebas/canciones/.gitkeep
+pruebas/salidas/*
+!pruebas/salidas/.gitkeep
+
+# Modelos y checkpoints
+*.keras
+checkpoints/
+
+# Entornos y caches
+venv/
+venv-gpu/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+.matplotlib-cache/
+.ipython/
+.vscode/
+.jupyter/
+
+# OS / material del curso
+.DS_Store
+*.pdf
+
+# Legacy raíz (por si reaparece)
+train/
+test/
+validate/
+train2/
+test2/
+validate2/
+train15/
+test15/
+validate15/
+canciones_nuevas/
+misc/

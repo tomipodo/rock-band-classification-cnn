@@ -1,0 +1,51 @@
+{
+  "run_tag": "run_t7020_musiccnn_8w",
+  "duration_seconds": 3656.475834417,
+  "params": {
+    "epochs": 80,
+    "batch_size": 32,
+    "lr": 0.001,
+    "seed": 42,
+    "patience": 12,
+    "spec_dir": "/Users/tomi/Documents/UTN/IA/TP2/data/spectrograms_8w_t7020",
+    "run_tag": "run_t7020_musiccnn_8w",
+    "quick": false
+  },
+  "classes": [
+    "beatles",
+    "black_sabbath",
+    "pink_floyd",
+    "queen",
+    "rolling_stones",
+    "siouxsie_and_the_banshees",
+    "the_clash",
+    "the_police",
+    "the_smiths",
+    "the_who"
+  ],
+  "train_windows": 4400,
+  "validate_windows": 624,
+  "test_windows": 1264,
+  "best_val_accuracy": 0.5608974099159241,
+  "best_val_loss": 1.6178678274154663,
+  "evaluations": {
+    "train": {
+      "window_accuracy": 0.7147727272727272,
+      "song_accuracy": 0.78,
+      "n_windows": 4400,
+      "n_songs": 550
+    },
+    "validate": {
+      "window_accuracy": 0.5608974358974359,
+      "song_accuracy": 0.5897435897435898,
+      "n_windows": 624,
+      "n_songs": 78
+    },
+    "test": {
+      "window_accuracy": 0.5268987341772152,
+      "song_accuracy": 0.5759493670886076,
+      "n_windows": 1264,
+      "n_songs": 158
+    }
+  }
+}

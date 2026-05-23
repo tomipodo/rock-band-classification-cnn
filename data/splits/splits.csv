@@ -1,0 +1,787 @@
+band,album,track_id,title,split
+beatles,Rubber Soul,1,Drive My Car,train
+beatles,Rubber Soul,2,Norwegian Wood (This Bird Has Flown),train
+beatles,Rubber Soul,3,You Won't See Me,train
+beatles,Rubber Soul,4,Nowhere Man,validate
+beatles,Rubber Soul,5,Think for Yourself,test
+beatles,Rubber Soul,6,The Word,train
+beatles,Rubber Soul,7,Michelle,train
+beatles,Rubber Soul,8,What Goes On,train
+beatles,Rubber Soul,9,Girl,train
+beatles,Rubber Soul,10,In My Life,train
+beatles,Revolver,11,Taxman,train
+beatles,Revolver,12,Eleanor Rigby,test
+beatles,Revolver,13,I'm Only Sleeping,test
+beatles,Revolver,14,Love You To,validate
+beatles,Revolver,15,"Here, There and Everywhere",validate
+beatles,Revolver,16,Yellow Submarine,train
+beatles,Revolver,17,She Said She Said,train
+beatles,Revolver,18,Good Day Sunshine,validate
+beatles,Revolver,19,And Your Bird Can Sing,train
+beatles,Revolver,20,For No One,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,21,Sgt. Pepper's Lonely Hearts Club Band,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,22,With a Little Help from My Friends,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,23,Lucy in the Sky with Diamonds,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,24,Getting Better,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,25,Fixing a Hole,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,26,She's Leaving Home,train
+beatles,Sgt. Pepper's Lonely Hearts Club Band,27,Being for the Benefit of Mr. Kite!,test
+beatles,Sgt. Pepper's Lonely Hearts Club Band,28,Within You Without You,test
+beatles,Sgt. Pepper's Lonely Hearts Club Band,29,When I'm Sixty-Four,validate
+beatles,Sgt. Pepper's Lonely Hearts Club Band,30,A Day in the Life,test
+beatles,Abbey Road,31,Come Together,train
+beatles,Abbey Road,32,Something,validate
+beatles,Abbey Road,33,Maxwell's Silver Hammer,train
+beatles,Abbey Road,34,Oh! Darling,train
+beatles,Abbey Road,35,Octopus's Garden,test
+beatles,Abbey Road,36,I Want You (She's So Heavy),validate
+beatles,Abbey Road,37,Here Comes the Sun,train
+beatles,Abbey Road,38,Because,train
+beatles,Abbey Road,39,You Never Give Me Your Money,train
+beatles,Abbey Road,40,Golden Slumbers,train
+beatles,Help!,41,Help!,train
+beatles,Help!,42,The Night Before,test
+beatles,Help!,43,You've Got to Hide Your Love Away,train
+beatles,Help!,44,I Need You,train
+beatles,Help!,45,You're Going to Lose That Girl,test
+beatles,Help!,46,Ticket to Ride,test
+beatles,Help!,47,Act Naturally,train
+beatles,Help!,48,It's Only Love,train
+beatles,Help!,49,You Like Me Too Much,train
+beatles,Help!,50,Tell Me What You See,train
+beatles,A Hard Day's Night,51,A Hard Day's Night,train
+beatles,A Hard Day's Night,52,I Should Have Known Better,train
+beatles,A Hard Day's Night,53,If I Fell,train
+beatles,A Hard Day's Night,54,And I Love Her,train
+beatles,A Hard Day's Night,55,Can't Buy Me Love,test
+beatles,A Hard Day's Night,56,Any Time at All,train
+beatles,A Hard Day's Night,57,I'll Cry Instead,train
+beatles,A Hard Day's Night,58,Things We Said Today,train
+beatles,A Hard Day's Night,59,I'm Happy Just to Dance with You,train
+beatles,A Hard Day's Night,60,Tell Me Why,train
+beatles,Beatles for Sale,61,No Reply,train
+beatles,Beatles for Sale,62,I'm a Loser,train
+beatles,Beatles for Sale,63,Baby's in Black,train
+beatles,Beatles for Sale,64,Rock and Roll Music,train
+beatles,Beatles for Sale,65,I'll Follow the Sun,test
+beatles,Beatles for Sale,66,Eight Days a Week,train
+beatles,Beatles for Sale,67,Every Little Thing,train
+beatles,Beatles for Sale,68,I Don't Want to Spoil the Party,train
+beatles,Beatles for Sale,69,What You're Doing,test
+beatles,Beatles for Sale,70,Honey Don't,validate
+beatles,Let It Be,71,Two of Us,train
+beatles,Let It Be,72,Dig a Pony,test
+beatles,Let It Be,73,Across the Universe,train
+beatles,Let It Be,74,I Me Mine,train
+beatles,Let It Be,75,Let It Be,train
+beatles,Let It Be,76,I've Got a Feeling,train
+beatles,Let It Be,77,One After 909,train
+beatles,Let It Be,78,The Long and Winding Road,test
+beatles,Let It Be,79,Get Back,test
+beatles,Let It Be,80,For You Blue,train
+black_sabbath,Black Sabbath,1,Black Sabbath,train
+black_sabbath,Black Sabbath,2,The Wizard,train
+black_sabbath,Black Sabbath,3,Behind the Wall of Sleep,train
+black_sabbath,Black Sabbath,4,N.I.B.,validate
+black_sabbath,Black Sabbath,5,Evil Woman,test
+black_sabbath,Black Sabbath,6,Sleeping Village,train
+black_sabbath,Black Sabbath,7,Warning,train
+black_sabbath,Paranoid,8,War Pigs,train
+black_sabbath,Paranoid,9,Paranoid,train
+black_sabbath,Paranoid,10,Planet Caravan,train
+black_sabbath,Paranoid,11,Iron Man,train
+black_sabbath,Paranoid,12,Electric Funeral,test
+black_sabbath,Paranoid,13,Hand of Doom,test
+black_sabbath,Paranoid,14,Rat Salad,validate
+black_sabbath,Paranoid,15,Fairies Wear Boots,validate
+black_sabbath,Master of Reality,16,Sweet Leaf,train
+black_sabbath,Master of Reality,17,After Forever,train
+black_sabbath,Master of Reality,18,Children of the Grave,validate
+black_sabbath,Master of Reality,19,Orchid,train
+black_sabbath,Master of Reality,20,Lord of This World,train
+black_sabbath,Master of Reality,21,Solitude,train
+black_sabbath,Master of Reality,22,Into the Void,train
+black_sabbath,Vol. 4,23,Wheels of Confusion,train
+black_sabbath,Vol. 4,24,Tomorrow's Dream,train
+black_sabbath,Vol. 4,25,Changes,train
+black_sabbath,Vol. 4,26,Supernaut,train
+black_sabbath,Vol. 4,27,Snowblind,test
+black_sabbath,Vol. 4,28,Cornucopia,test
+black_sabbath,Vol. 4,29,Laguna Sunrise,validate
+black_sabbath,Vol. 4,30,St. Vitus' Dance,test
+black_sabbath,Vol. 4,31,Under the Sun,train
+black_sabbath,Sabbath Bloody Sabbath,32,Sabbath Bloody Sabbath,validate
+black_sabbath,Sabbath Bloody Sabbath,33,A National Acrobat,train
+black_sabbath,Sabbath Bloody Sabbath,34,Sabbra Cadabra,train
+black_sabbath,Sabbath Bloody Sabbath,35,Killing Yourself to Live,test
+black_sabbath,Sabbath Bloody Sabbath,36,Who Are You?,validate
+black_sabbath,Sabbath Bloody Sabbath,37,Looking for Today,train
+black_sabbath,Sabbath Bloody Sabbath,38,Spiral Architect,train
+black_sabbath,Sabotage,39,Hole in the Sky,train
+black_sabbath,Sabotage,40,Symptom of the Universe,train
+black_sabbath,Sabotage,41,Megalomania,train
+black_sabbath,Sabotage,42,The Thrill of It All,test
+black_sabbath,Sabotage,43,Supertzar,train
+black_sabbath,Sabotage,44,Am I Going Insane (Radio),train
+black_sabbath,Sabotage,45,The Writ,test
+black_sabbath,Technical Ecstasy,46,Back Street Kids,test
+black_sabbath,Technical Ecstasy,47,It's Alright,train
+black_sabbath,Technical Ecstasy,48,Rock 'n' Roll Doctor,train
+black_sabbath,Technical Ecstasy,49,She's Gone,train
+black_sabbath,Technical Ecstasy,50,Gypsy,train
+black_sabbath,Technical Ecstasy,51,All Moving Parts (Stand Still),train
+black_sabbath,Technical Ecstasy,52,Dirty Women,train
+black_sabbath,Never Say Die!,53,Never Say Die,train
+black_sabbath,Never Say Die!,54,Johnny Blade,train
+black_sabbath,Never Say Die!,55,Junior's Eyes,test
+black_sabbath,Never Say Die!,56,A Hard Road,train
+black_sabbath,Never Say Die!,57,Shock Wave,train
+black_sabbath,Never Say Die!,58,Air Dance,train
+black_sabbath,Never Say Die!,59,Over to You,train
+black_sabbath,Never Say Die!,60,Breakout,train
+black_sabbath,Never Say Die!,61,Swinging the Chain,train
+black_sabbath,Heaven and Hell,62,Neon Knights,train
+black_sabbath,Heaven and Hell,63,Children of the Sea,train
+black_sabbath,Heaven and Hell,64,Lady Evil,train
+black_sabbath,Heaven and Hell,65,Heaven and Hell,test
+black_sabbath,Heaven and Hell,66,Wishing Well,train
+black_sabbath,Heaven and Hell,67,Die Young,train
+black_sabbath,Heaven and Hell,68,Walk Away,train
+black_sabbath,Heaven and Hell,69,Lonely Is the Word,test
+black_sabbath,Mob Rules,70,Turn Up the Night,validate
+black_sabbath,Mob Rules,71,Voodoo,train
+black_sabbath,Mob Rules,72,The Sign of the Southern Cross,test
+black_sabbath,Mob Rules,73,E5150,train
+black_sabbath,Mob Rules,74,The Mob Rules,train
+black_sabbath,Mob Rules,75,Country Girl,train
+black_sabbath,Mob Rules,76,Slipping Away,train
+black_sabbath,Mob Rules,77,Falling Off the Edge of the World,train
+black_sabbath,Mob Rules,78,Over and Over,test
+black_sabbath,Dehumanizer,79,Computer God,test
+black_sabbath,Dehumanizer,80,After All (The Dead),train
+pink_floyd,The Piper at the Gates of Dawn,1,Astronomy Domine,train
+pink_floyd,The Piper at the Gates of Dawn,2,Lucifer Sam,train
+pink_floyd,The Piper at the Gates of Dawn,3,Matilda Mother,train
+pink_floyd,The Piper at the Gates of Dawn,4,Pow R. Toc H.,validate
+pink_floyd,The Piper at the Gates of Dawn,5,Take Up Thy Stethoscope and Walk,test
+pink_floyd,The Piper at the Gates of Dawn,6,Interstellar Overdrive,train
+pink_floyd,The Piper at the Gates of Dawn,7,The Gnome,train
+pink_floyd,The Piper at the Gates of Dawn,8,Chapter 24,train
+pink_floyd,The Piper at the Gates of Dawn,9,Scarecrow,train
+pink_floyd,The Piper at the Gates of Dawn,10,Bike,train
+pink_floyd,A Saucerful of Secrets,11,Let There Be More Light,train
+pink_floyd,A Saucerful of Secrets,12,Remember a Day,test
+pink_floyd,A Saucerful of Secrets,13,Set the Controls for the Heart of the Sun,test
+pink_floyd,A Saucerful of Secrets,14,Corporal Clegg,validate
+pink_floyd,A Saucerful of Secrets,15,A Saucerful of Secrets,validate
+pink_floyd,A Saucerful of Secrets,16,See-Saw,train
+pink_floyd,A Saucerful of Secrets,17,Jugband Blues,train
+pink_floyd,Meddle,18,One of These Days,validate
+pink_floyd,Meddle,19,A Pillow of Winds,train
+pink_floyd,Meddle,20,Fearless,train
+pink_floyd,Meddle,21,San Tropez,train
+pink_floyd,Meddle,22,Seamus,train
+pink_floyd,Meddle,23,Echoes,train
+pink_floyd,Obscured by Clouds,24,Obscured by Clouds,train
+pink_floyd,Obscured by Clouds,25,When You're In,train
+pink_floyd,Obscured by Clouds,26,Burning Bridges,train
+pink_floyd,Obscured by Clouds,27,The Gold It's in the...,test
+pink_floyd,Obscured by Clouds,28,Wot's... Uh the Deal,test
+pink_floyd,Obscured by Clouds,29,Mudmen,validate
+pink_floyd,Obscured by Clouds,30,Childhood's End,test
+pink_floyd,Obscured by Clouds,31,Free Four,train
+pink_floyd,Obscured by Clouds,32,Stay,validate
+pink_floyd,Obscured by Clouds,33,Absolutely Curtains,train
+pink_floyd,The Dark Side of the Moon,34,Speak to Me,train
+pink_floyd,The Dark Side of the Moon,35,Breathe (In the Air),test
+pink_floyd,The Dark Side of the Moon,36,On the Run,validate
+pink_floyd,The Dark Side of the Moon,37,Time,train
+pink_floyd,The Dark Side of the Moon,38,The Great Gig in the Sky,train
+pink_floyd,The Dark Side of the Moon,39,Money,train
+pink_floyd,The Dark Side of the Moon,40,Us and Them,train
+pink_floyd,The Dark Side of the Moon,41,Any Colour You Like,train
+pink_floyd,The Dark Side of the Moon,42,Brain Damage,test
+pink_floyd,The Dark Side of the Moon,43,Eclipse,train
+pink_floyd,Wish You Were Here,44,Shine On You Crazy Diamond (Parts I-V),train
+pink_floyd,Wish You Were Here,45,Welcome to the Machine,test
+pink_floyd,Wish You Were Here,46,Have a Cigar,test
+pink_floyd,Wish You Were Here,47,Wish You Were Here,train
+pink_floyd,Wish You Were Here,48,Shine On You Crazy Diamond (Parts VI-IX),train
+pink_floyd,Animals,49,Pigs on the Wing 1,train
+pink_floyd,Animals,50,Dogs,train
+pink_floyd,Animals,51,Pigs (Three Different Ones),train
+pink_floyd,Animals,52,Sheep,train
+pink_floyd,Animals,53,Pigs on the Wing 2,train
+pink_floyd,The Wall,54,In the Flesh?,train
+pink_floyd,The Wall,55,The Thin Ice,test
+pink_floyd,The Wall,56,"Another Brick in the Wall, Pt. 1",train
+pink_floyd,The Wall,57,The Happiest Days of Our Lives,train
+pink_floyd,The Wall,58,"Another Brick in the Wall, Pt. 2",train
+pink_floyd,The Wall,59,Mother,train
+pink_floyd,The Wall,60,Goodbye Blue Sky,train
+pink_floyd,The Wall,61,Young Lust,train
+pink_floyd,The Wall,62,Comfortably Numb,train
+pink_floyd,The Wall,63,Hey You,train
+pink_floyd,The Wall,64,Run Like Hell,train
+pink_floyd,The Wall,65,Waiting for the Worms,test
+pink_floyd,The Wall,66,Stop,train
+pink_floyd,The Wall,67,The Trial,train
+pink_floyd,The Wall,68,Outside the Wall,train
+pink_floyd,The Final Cut,69,The Post War Dream,test
+pink_floyd,The Final Cut,70,Your Possible Pasts,validate
+pink_floyd,The Final Cut,71,The Hero's Return,train
+pink_floyd,The Final Cut,72,The Gunner's Dream,test
+pink_floyd,The Final Cut,73,Paranoid Eyes,train
+pink_floyd,The Final Cut,74,The Fletcher Memorial Home,train
+pink_floyd,The Final Cut,75,Southampton Dock,train
+pink_floyd,The Final Cut,76,The Final Cut,train
+pink_floyd,The Final Cut,77,Not Now John,train
+pink_floyd,The Final Cut,78,Two Suns in the Sunset,test
+pink_floyd,More,79,Green Is the Colour,test
+pink_floyd,More,80,Cymbaline,train
+queen,Queen,1,Keep Yourself Alive,train
+queen,Queen,2,Doing All Right,train
+queen,Queen,3,Great King Rat,train
+queen,Queen,4,Modern Times Rock 'n' Roll,validate
+queen,Queen,5,Son and Daughter,test
+queen,Queen,6,Jesus,train
+queen,Queen,7,Seven Seas of Rhye,train
+queen,Queen II,8,Procession,train
+queen,Queen II,9,Father to Son,train
+queen,Queen II,10,White Queen (As It Began),train
+queen,Queen II,11,Some Day One Day,train
+queen,Queen II,12,The Loser in the End,test
+queen,Queen II,13,Ogre Battle,test
+queen,Queen II,14,The Fairy Feller's Master-Stroke,validate
+queen,Queen II,15,Nevermore,validate
+queen,Queen II,16,The March of the Black Queen,train
+queen,Queen II,17,Funny How Love Is,train
+queen,Sheer Heart Attack,18,Brighton Rock,validate
+queen,Sheer Heart Attack,19,Killer Queen,train
+queen,Sheer Heart Attack,20,Tenement Funster,train
+queen,Sheer Heart Attack,21,Flick of the Wrist,train
+queen,Sheer Heart Attack,22,Lily of the Valley,train
+queen,Sheer Heart Attack,23,Now I'm Here,train
+queen,Sheer Heart Attack,24,In the Lap of the Gods,train
+queen,Sheer Heart Attack,25,Stone Cold Crazy,train
+queen,Sheer Heart Attack,26,Dear Friends,train
+queen,Sheer Heart Attack,27,Misfire,test
+queen,Sheer Heart Attack,28,Bring Back That Leroy Brown,test
+queen,Sheer Heart Attack,29,She Makes Me (Stormtrooper in Stilettoes),validate
+queen,A Night at the Opera,30,Death on Two Legs (Dedicated to...),test
+queen,A Night at the Opera,31,Lazing on a Sunday Afternoon,train
+queen,A Night at the Opera,32,I'm in Love with My Car,validate
+queen,A Night at the Opera,33,You're My Best Friend,train
+queen,A Night at the Opera,34,'39,train
+queen,A Night at the Opera,35,Sweet Lady,test
+queen,A Night at the Opera,36,Seaside Rendezvous,validate
+queen,A Night at the Opera,37,The Prophet's Song,train
+queen,A Night at the Opera,38,Love of My Life,train
+queen,A Night at the Opera,39,Bohemian Rhapsody,train
+queen,A Day at the Races,40,Tie Your Mother Down,train
+queen,A Day at the Races,41,You Take My Breath Away,train
+queen,A Day at the Races,42,Long Away,test
+queen,A Day at the Races,43,The Millionaire Waltz,train
+queen,A Day at the Races,44,You and I,train
+queen,A Day at the Races,45,Somebody to Love,test
+queen,A Day at the Races,46,White Man,test
+queen,A Day at the Races,47,Good Old-Fashioned Lover Boy,train
+queen,A Day at the Races,48,Drowse,train
+queen,A Day at the Races,49,Teo Torriatte (Let Us Cling Together),train
+queen,News of the World,50,We Will Rock You,train
+queen,News of the World,51,We Are the Champions,train
+queen,News of the World,52,Sheer Heart Attack,train
+queen,News of the World,53,"All Dead, All Dead",train
+queen,News of the World,54,Spread Your Wings,train
+queen,News of the World,55,Fight from the Inside,test
+queen,News of the World,56,"Get Down, Make Love",train
+queen,News of the World,57,Sleeping on the Sidewalk,train
+queen,News of the World,58,Who Needs You,train
+queen,News of the World,59,It's Late,train
+queen,News of the World,60,My Melancholy Blues,train
+queen,Jazz,61,Mustapha,train
+queen,Jazz,62,Fat Bottomed Girls,train
+queen,Jazz,63,Jealousy,train
+queen,Jazz,64,Bicycle Race,train
+queen,Jazz,65,If You Can't Beat Them,test
+queen,Jazz,66,Let Me Entertain You,train
+queen,Jazz,67,Dead on Time,train
+queen,Jazz,68,In Only Seven Days,train
+queen,Jazz,69,Dreamer's Ball,test
+queen,Jazz,70,Fun It,validate
+queen,Jazz,71,Leaving Home Ain't Easy,train
+queen,Jazz,72,Don't Stop Me Now,test
+queen,Jazz,73,More of That Jazz,train
+queen,The Game,74,Play the Game,train
+queen,The Game,75,Dragon Attack,train
+queen,The Game,76,Another One Bites the Dust,train
+queen,The Game,77,Need Your Loving Tonight,train
+queen,The Game,78,Crazy Little Thing Called Love,test
+queen,The Game,79,Rock It (Prime Jive),test
+queen,The Game,80,Don't Try Suicide,train
+rolling_stones,Beggars Banquet,1,Sympathy for the Devil,train
+rolling_stones,Beggars Banquet,2,No Expectations,train
+rolling_stones,Beggars Banquet,3,Dear Doctor,train
+rolling_stones,Beggars Banquet,4,Parachute Woman,validate
+rolling_stones,Beggars Banquet,5,Jigsaw Puzzle,test
+rolling_stones,Beggars Banquet,6,Street Fighting Man,train
+rolling_stones,Beggars Banquet,7,Prodigal Son,train
+rolling_stones,Beggars Banquet,8,Stray Cat Blues,train
+rolling_stones,Beggars Banquet,9,Factory Girl,train
+rolling_stones,Beggars Banquet,10,Salt of the Earth,train
+rolling_stones,Let It Bleed,11,Gimme Shelter,train
+rolling_stones,Let It Bleed,12,Love in Vain,test
+rolling_stones,Let It Bleed,13,Let It Bleed,test
+rolling_stones,Let It Bleed,14,Midnight Rambler,validate
+rolling_stones,Let It Bleed,15,You Got the Silver,validate
+rolling_stones,Let It Bleed,16,Monkey Man,train
+rolling_stones,Let It Bleed,17,You Can't Always Get What You Want,train
+rolling_stones,Sticky Fingers,18,Brown Sugar,validate
+rolling_stones,Sticky Fingers,19,Sway,train
+rolling_stones,Sticky Fingers,20,Wild Horses,train
+rolling_stones,Sticky Fingers,21,Can't You Hear Me Knocking,train
+rolling_stones,Sticky Fingers,22,You Gotta Move,train
+rolling_stones,Sticky Fingers,23,Bitch,train
+rolling_stones,Sticky Fingers,24,I Got the Blues,train
+rolling_stones,Sticky Fingers,25,Sister Morphine,train
+rolling_stones,Sticky Fingers,26,Dead Flowers,train
+rolling_stones,Sticky Fingers,27,Moonlight Mile,test
+rolling_stones,Exile on Main St.,28,Rocks Off,test
+rolling_stones,Exile on Main St.,29,Rip This Joint,validate
+rolling_stones,Exile on Main St.,30,Shake Your Hips,test
+rolling_stones,Exile on Main St.,31,Casino Boogie,train
+rolling_stones,Exile on Main St.,32,Tumbling Dice,validate
+rolling_stones,Exile on Main St.,33,Sweet Virginia,train
+rolling_stones,Exile on Main St.,34,Torn and Frayed,train
+rolling_stones,Exile on Main St.,35,Sweet Black Angel,test
+rolling_stones,Exile on Main St.,36,Loving Cup,validate
+rolling_stones,Exile on Main St.,37,Happy,train
+rolling_stones,Exile on Main St.,38,Turd on the Run,train
+rolling_stones,Exile on Main St.,39,Ventilator Blues,train
+rolling_stones,Exile on Main St.,40,I Just Want to See His Face,train
+rolling_stones,Exile on Main St.,41,Let It Loose,train
+rolling_stones,Exile on Main St.,42,All Down the Line,test
+rolling_stones,Exile on Main St.,43,Stop Breaking Down,train
+rolling_stones,Exile on Main St.,44,Shine a Light,train
+rolling_stones,Exile on Main St.,45,Soul Survivor,test
+rolling_stones,Goats Head Soup,46,Dancing with Mr. D,test
+rolling_stones,Goats Head Soup,47,100 Years Ago,train
+rolling_stones,Goats Head Soup,48,Coming Down Again,train
+rolling_stones,Goats Head Soup,49,Doo Doo Doo Doo Doo (Heartbreaker),train
+rolling_stones,Goats Head Soup,50,Angie,train
+rolling_stones,Goats Head Soup,51,Silver Train,train
+rolling_stones,Goats Head Soup,52,Hide Your Love,train
+rolling_stones,Goats Head Soup,53,Winter,train
+rolling_stones,Goats Head Soup,54,Can You Hear the Music?,train
+rolling_stones,Goats Head Soup,55,Star Star,test
+rolling_stones,Some Girls,56,Miss You,train
+rolling_stones,Some Girls,57,When the Whip Comes Down,train
+rolling_stones,Some Girls,58,Just My Imagination (Running Away with Me),train
+rolling_stones,Some Girls,59,Some Girls,train
+rolling_stones,Some Girls,60,Lies,train
+rolling_stones,Some Girls,61,Far Away Eyes,train
+rolling_stones,Some Girls,62,Respectable,train
+rolling_stones,Some Girls,63,Before They Make Me Run,train
+rolling_stones,Some Girls,64,Beast of Burden,train
+rolling_stones,Some Girls,65,Shattered,test
+rolling_stones,Tattoo You,66,Start Me Up,train
+rolling_stones,Tattoo You,67,Hang Fire,train
+rolling_stones,Tattoo You,68,Slave,train
+rolling_stones,Tattoo You,69,Little T&A,test
+rolling_stones,Tattoo You,70,Black Limousine,validate
+rolling_stones,Tattoo You,71,Neighbours,train
+rolling_stones,Tattoo You,72,Worried About You,test
+rolling_stones,Tattoo You,73,Tops,train
+rolling_stones,Tattoo You,74,Heaven,train
+rolling_stones,Tattoo You,75,No Use in Crying,train
+rolling_stones,Tattoo You,76,Waiting on a Friend,train
+rolling_stones,Emotional Rescue,77,Dance (Pt. 1),train
+rolling_stones,Emotional Rescue,78,Summer Romance,test
+rolling_stones,Emotional Rescue,79,Send It to Me,test
+rolling_stones,Emotional Rescue,80,Let Me Go,train
+siouxsie_and_the_banshees,The Scream,1,Pure,train
+siouxsie_and_the_banshees,The Scream,2,Jigsaw Feeling,train
+siouxsie_and_the_banshees,The Scream,3,Overground,train
+siouxsie_and_the_banshees,The Scream,4,Carcass,validate
+siouxsie_and_the_banshees,The Scream,5,Helter Skelter,test
+siouxsie_and_the_banshees,The Scream,6,Mirage,train
+siouxsie_and_the_banshees,The Scream,7,Metal Postcard (Mittageisen),train
+siouxsie_and_the_banshees,The Scream,8,Nicotine Stain,train
+siouxsie_and_the_banshees,The Scream,9,Suburban Relapse,train
+siouxsie_and_the_banshees,The Scream,10,Switch,train
+siouxsie_and_the_banshees,Join Hands,11,Poppy Day,train
+siouxsie_and_the_banshees,Join Hands,12,Regal Zone,test
+siouxsie_and_the_banshees,Join Hands,13,Placebo Effect,test
+siouxsie_and_the_banshees,Join Hands,14,Icon,validate
+siouxsie_and_the_banshees,Join Hands,15,Premature Burial,validate
+siouxsie_and_the_banshees,Join Hands,16,Playground Twist,train
+siouxsie_and_the_banshees,Join Hands,17,Mother / Oh Mein Papa,train
+siouxsie_and_the_banshees,Join Hands,18,The Lord's Prayer,validate
+siouxsie_and_the_banshees,Kaleidoscope,19,Happy House,train
+siouxsie_and_the_banshees,Kaleidoscope,20,Tenant,train
+siouxsie_and_the_banshees,Kaleidoscope,21,Trophy,train
+siouxsie_and_the_banshees,Kaleidoscope,22,Hybrid,train
+siouxsie_and_the_banshees,Kaleidoscope,23,Clockface,train
+siouxsie_and_the_banshees,Kaleidoscope,24,Lunar Camel,train
+siouxsie_and_the_banshees,Kaleidoscope,25,Christine,train
+siouxsie_and_the_banshees,Kaleidoscope,26,Desert Kisses,train
+siouxsie_and_the_banshees,Kaleidoscope,27,Red Light,test
+siouxsie_and_the_banshees,Kaleidoscope,28,Paradise Place,test
+siouxsie_and_the_banshees,Kaleidoscope,29,Skin,validate
+siouxsie_and_the_banshees,Juju,30,Spellbound,test
+siouxsie_and_the_banshees,Juju,31,Into the Light,train
+siouxsie_and_the_banshees,Juju,32,Arabian Knights,validate
+siouxsie_and_the_banshees,Juju,33,Halloween,train
+siouxsie_and_the_banshees,Juju,34,Monitor,train
+siouxsie_and_the_banshees,Juju,35,Night Shift,test
+siouxsie_and_the_banshees,Juju,36,Sin in My Heart,validate
+siouxsie_and_the_banshees,Juju,37,Head Cut,train
+siouxsie_and_the_banshees,Juju,38,Voodoo Dolly,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,39,Cascade,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,40,Green Fingers,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,41,Obsession,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,42,She's a Carnival,test
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,43,Circle,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,44,Melt!,train
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,45,Painted Bird,test
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,46,Cocoon,test
+siouxsie_and_the_banshees,A Kiss in the Dreamhouse,47,Slowdive,train
+siouxsie_and_the_banshees,Hyæna,48,Dazzle,train
+siouxsie_and_the_banshees,Hyæna,49,We Hunger,train
+siouxsie_and_the_banshees,Hyæna,50,Take Me Back,train
+siouxsie_and_the_banshees,Hyæna,51,Belladonna,train
+siouxsie_and_the_banshees,Hyæna,52,Swimming Horses,train
+siouxsie_and_the_banshees,Hyæna,53,Bring Me the Head of the Preacher Man,train
+siouxsie_and_the_banshees,Hyæna,54,Running Town,train
+siouxsie_and_the_banshees,Hyæna,55,Pointing Bone,test
+siouxsie_and_the_banshees,Hyæna,56,Blow the House Down,train
+siouxsie_and_the_banshees,Tinderbox,57,Candyman,train
+siouxsie_and_the_banshees,Tinderbox,58,The Sweetest Chill,train
+siouxsie_and_the_banshees,Tinderbox,59,This Unrest,train
+siouxsie_and_the_banshees,Tinderbox,60,Cities in Dust,train
+siouxsie_and_the_banshees,Tinderbox,61,Cannons,train
+siouxsie_and_the_banshees,Tinderbox,62,Party's Fall,train
+siouxsie_and_the_banshees,Tinderbox,63,92°,train
+siouxsie_and_the_banshees,Tinderbox,64,Lands End,train
+siouxsie_and_the_banshees,Peepshow,65,Peek-A-Boo,test
+siouxsie_and_the_banshees,Peepshow,66,The Killing Jar,train
+siouxsie_and_the_banshees,Peepshow,67,Scarecrow,train
+siouxsie_and_the_banshees,Peepshow,68,Carousel,train
+siouxsie_and_the_banshees,Peepshow,69,Ornaments of Gold,test
+siouxsie_and_the_banshees,Peepshow,70,Turn to Stone,validate
+siouxsie_and_the_banshees,Peepshow,71,Rawhead and Bloody Bones,train
+siouxsie_and_the_banshees,Peepshow,72,Rhapsody,test
+siouxsie_and_the_banshees,Superstition,73,Kiss Them for Me,train
+siouxsie_and_the_banshees,Superstition,74,Fear (of the Unknown),train
+siouxsie_and_the_banshees,Superstition,75,Cry,train
+siouxsie_and_the_banshees,Superstition,76,Drifter,train
+siouxsie_and_the_banshees,Superstition,77,Little Sister,train
+siouxsie_and_the_banshees,Superstition,78,Silver Waterfalls,test
+siouxsie_and_the_banshees,Superstition,79,Softly,test
+siouxsie_and_the_banshees,Superstition,80,Sick Child,train
+the_clash,The Clash,1,Clash City Rockers,train
+the_clash,The Clash,2,I'm So Bored with the U.S.A.,train
+the_clash,The Clash,3,White Riot,train
+the_clash,The Clash,4,Remote Control,validate
+the_clash,The Clash,5,Hate and War,test
+the_clash,The Clash,6,What's My Name,train
+the_clash,The Clash,7,Deny,train
+the_clash,The Clash,8,Cheat,train
+the_clash,The Clash,9,Protex Blue,train
+the_clash,The Clash,10,Police & Thieves,train
+the_clash,The Clash,11,Jail Guitar Doors,train
+the_clash,Give 'Em Enough Rope,12,Safe European Home,test
+the_clash,Give 'Em Enough Rope,13,English Civil War,test
+the_clash,Give 'Em Enough Rope,14,Tommy Gun,validate
+the_clash,Give 'Em Enough Rope,15,Julie's in the Drug Squad,validate
+the_clash,Give 'Em Enough Rope,16,Last Gang in Town,train
+the_clash,Give 'Em Enough Rope,17,Guns on the Roof,train
+the_clash,Give 'Em Enough Rope,18,Drug-Stabbing Time,validate
+the_clash,Give 'Em Enough Rope,19,All the Young Punks (New Boots and Contracts),train
+the_clash,Give 'Em Enough Rope,20,Cheapskate,train
+the_clash,Give 'Em Enough Rope,21,Stay Free,train
+the_clash,Give 'Em Enough Rope,22,(White Man) In Hammersmith Palais,train
+the_clash,London Calling,23,London Calling,train
+the_clash,London Calling,24,Brand New Cadillac,train
+the_clash,London Calling,25,Jimmy Jazz,train
+the_clash,London Calling,26,Hateful,train
+the_clash,London Calling,27,Rudie Can't Fail,test
+the_clash,London Calling,28,Spanish Bombs,test
+the_clash,London Calling,29,The Right Profile,validate
+the_clash,London Calling,30,Lost in the Supermarket,test
+the_clash,London Calling,31,Clampdown,train
+the_clash,London Calling,32,The Guns of Brixton,validate
+the_clash,London Calling,33,Wrong 'Em Boyo,train
+the_clash,London Calling,34,Death or Glory,train
+the_clash,London Calling,35,Koka Kola,test
+the_clash,London Calling,36,The Card Cheat,validate
+the_clash,London Calling,37,Revolution Rock,train
+the_clash,London Calling,38,Train in Vain (Stand by Me),train
+the_clash,Sandinista!,39,The Magnificent Seven,train
+the_clash,Sandinista!,40,Hitsville U.K.,train
+the_clash,Sandinista!,41,Junco Partner,train
+the_clash,Sandinista!,42,Ivan Meets G.I. Joe,test
+the_clash,Sandinista!,43,The Leader,train
+the_clash,Sandinista!,44,Something About England,train
+the_clash,Sandinista!,45,Rebel Waltz,test
+the_clash,Sandinista!,46,Look Here,test
+the_clash,Sandinista!,47,The Crooked Beat,train
+the_clash,Sandinista!,48,Somebody Got Murdered,train
+the_clash,Sandinista!,49,One More Time,train
+the_clash,Sandinista!,50,Lightning Strikes (Not Once but Twice),train
+the_clash,Sandinista!,51,Up in Heaven (Not Only Here),train
+the_clash,Sandinista!,52,Corner Soul,train
+the_clash,Sandinista!,53,Let's Go Crazy,train
+the_clash,Sandinista!,54,If Music Could Talk,train
+the_clash,Sandinista!,55,Police on My Back,test
+the_clash,Sandinista!,56,Midnight Log,train
+the_clash,Sandinista!,57,The Equaliser,train
+the_clash,Sandinista!,58,The Call Up,train
+the_clash,Combat Rock,59,Know Your Rights,train
+the_clash,Combat Rock,60,Should I Stay or Should I Go,train
+the_clash,Combat Rock,61,Rock the Casbah,train
+the_clash,Combat Rock,62,Red Angel Dragnet,train
+the_clash,Combat Rock,63,Straight to Hell,train
+the_clash,Combat Rock,64,Overpowered by Funk,train
+the_clash,Combat Rock,65,Atom Tan,test
+the_clash,Combat Rock,66,Sean Flynn,train
+the_clash,Combat Rock,67,Ghetto Defendant,train
+the_clash,Combat Rock,68,Inoculated City,train
+the_clash,Combat Rock,69,Death Is a Star,test
+the_clash,Cut the Crap,70,This Is England,validate
+the_clash,Cut the Crap,71,North and South,train
+the_clash,Cut the Crap,72,We Are the Clash,test
+the_clash,Cut the Crap,73,Dictator,train
+the_clash,Cut the Crap,74,Movers and Shakers,train
+the_clash,Cut the Crap,75,Life Is Wild,train
+the_clash,Cut the Crap,76,Fingerpoppin',train
+the_clash,Cut the Crap,77,Play to Win,train
+the_clash,Cut the Crap,78,Three Card Trick,test
+the_clash,Cut the Crap,79,Dirty Punk,test
+the_clash,Black Market Clash,80,Armagideon Time,train
+the_police,Outlandos d'Amour,1,Peanuts,train
+the_police,Outlandos d'Amour,2,Can't Stand Losing You,test
+the_police,Outlandos d'Amour,3,Roxanne,train
+the_police,Outlandos d'Amour,4,Hole in My Life,validate
+the_police,Outlandos d'Amour,5,Deathwish,test
+the_police,Outlandos d'Amour,6,So Lonely,test
+the_police,Outlandos d'Amour,7,Next to You,train
+the_police,Outlandos d'Amour,8,Be My Girl - Sally,train
+the_police,Outlandos d'Amour,9,Truth Hits Everybody,train
+the_police,Outlandos d'Amour,10,Born in the 50s,train
+the_police,Outlandos d'Amour,11,Masoko Tanga,train
+the_police,Reggatta de Blanc,12,Message in a Bottle,test
+the_police,Reggatta de Blanc,13,Reggatta de Blanc,test
+the_police,Reggatta de Blanc,14,It's Alright for You,validate
+the_police,Reggatta de Blanc,15,Bring on the Night,validate
+the_police,Reggatta de Blanc,16,On Any Other Day,train
+the_police,Reggatta de Blanc,17,The Bed's Too Big Without You,train
+the_police,Reggatta de Blanc,18,Contact,validate
+the_police,Reggatta de Blanc,19,Does Everyone Stare,train
+the_police,Reggatta de Blanc,20,No Time This Time,train
+the_police,Reggatta de Blanc,21,Walking on the Moon,train
+the_police,Zenyatta Mondatta,22,Don't Stand So Close to Me,train
+the_police,Zenyatta Mondatta,23,Driven to Tears,train
+the_police,Zenyatta Mondatta,24,"When the World Is Running Down, You Make the Best of What's Still Around",train
+the_police,Zenyatta Mondatta,25,Canary in a Coalmine,train
+the_police,Zenyatta Mondatta,26,Voices Inside My Head,train
+the_police,Zenyatta Mondatta,27,Bombs Away,train
+the_police,Zenyatta Mondatta,28,"De Do Do Do, De Da Da Da",train
+the_police,Zenyatta Mondatta,29,Behind My Camel,validate
+the_police,Zenyatta Mondatta,30,Man in a Suitcase,train
+the_police,Zenyatta Mondatta,31,Shadows in the Rain,train
+the_police,Zenyatta Mondatta,32,The Other Way of Stopping,validate
+the_police,Ghost in the Machine,33,Spirits in the Material World,test
+the_police,Ghost in the Machine,34,Every Little Thing She Does Is Magic,train
+the_police,Ghost in the Machine,35,Invisible Sun,train
+the_police,Ghost in the Machine,36,Hungry for You (J'aurais Toujours Faim de Toi),validate
+the_police,Ghost in the Machine,37,Demolition Man,train
+the_police,Ghost in the Machine,38,Rehumanize Yourself,train
+the_police,Ghost in the Machine,39,One World (Not Three),test
+the_police,Ghost in the Machine,40,Omegaman,train
+the_police,Ghost in the Machine,41,Secret Journey,train
+the_police,Ghost in the Machine,42,Darkness,test
+the_police,Ghost in the Machine,43,Too Much Information,train
+the_police,Synchronicity,44,Synchronicity I,train
+the_police,Synchronicity,45,Walking in Your Footsteps,test
+the_police,Synchronicity,46,O My God,test
+the_police,Synchronicity,47,Mother,train
+the_police,Synchronicity,48,Miss Gradenko,train
+the_police,Synchronicity,49,Every Breath You Take,train
+the_police,Synchronicity,50,King of Pain,train
+the_police,Synchronicity,51,Wrapped Around Your Finger,train
+the_police,Synchronicity,52,Tea in the Sahara,train
+the_police,Synchronicity,53,Synchronicity II,train
+the_police,Non-Album Singles,54,Fall Out,train
+the_police,Non-Album Singles,55,Friends,test
+the_police,Non-Album Singles,56,A Sermon,train
+the_police,Non-Album Singles,57,Nothing Achieving,train
+the_police,Non-Album Singles,58,Dead End Job,train
+the_police,Non-Album Singles,59,Visions of the Night,train
+the_police,Non-Album Singles,60,Landlord,train
+the_police,Non-Album Singles,61,Flexible Strategies,train
+the_police,Non-Album Singles,62,Murder by Numbers,train
+the_police,Non-Album Singles,63,I Can't Take Losing You,test
+the_police,Message in a Box,64,Low Life,train
+the_police,Message in a Box,65,Shambelle,train
+the_police,Message in a Box,66,Someone to Talk To,train
+the_police,Message in a Box,67,Once Upon a Daydream,test
+the_police,Message in a Box,68,Needles and Pins,train
+the_police,Message in a Box,69,I Roved Out,train
+the_police,Message in a Box,70,Bomb Factory,train
+the_police,Brimstone and Treacle,71,How Stupid Mr. Bates,test
+the_police,Brimstone and Treacle,72,I Burn for You,train
+the_police,Brimstone and Treacle,73,A Kind of Loving,test
+the_smiths,The Smiths,1,Reel Around the Fountain,train
+the_smiths,The Smiths,2,Handsome Devil,test
+the_smiths,The Smiths,3,Miserable Lie,train
+the_smiths,The Smiths,4,Pretty Girls Make Graves,validate
+the_smiths,The Smiths,5,The Hand That Rocks the Cradle,test
+the_smiths,The Smiths,6,This Charming Man,test
+the_smiths,The Smiths,7,Still Ill,train
+the_smiths,The Smiths,8,Hand in Glove,train
+the_smiths,The Smiths,9,What Difference Does It Make?,train
+the_smiths,The Smiths,10,These Things Take Time,train
+the_smiths,The Smiths,11,You've Got Everything Now,train
+the_smiths,The Smiths,12,Accept Yourself,test
+the_smiths,The Smiths,13,I Don't Owe You Anything,test
+the_smiths,The Smiths,14,Suffer Little Children,validate
+the_smiths,Hatful of Hollow,15,"William, It Was Really Nothing",validate
+the_smiths,Hatful of Hollow,16,This Night Has Opened My Eyes,train
+the_smiths,Hatful of Hollow,17,Girl Afraid,train
+the_smiths,Hatful of Hollow,18,Back to the Old House,validate
+the_smiths,Hatful of Hollow,19,"Please, Please, Please, Let Me Get What I Want",train
+the_smiths,Hatful of Hollow,20,Heaven Knows I'm Miserable Now,train
+the_smiths,Meat Is Murder,21,The Headmaster Ritual,train
+the_smiths,Meat Is Murder,22,I Want the One I Can't Have,train
+the_smiths,Meat Is Murder,23,What She Said,train
+the_smiths,Meat Is Murder,24,That Joke Isn't Funny Anymore,train
+the_smiths,Meat Is Murder,25,How Soon Is Now?,train
+the_smiths,Meat Is Murder,26,Nowhere Fast,train
+the_smiths,Meat Is Murder,27,Well I Wonder,train
+the_smiths,Meat Is Murder,28,Barbarism Begins at Home,train
+the_smiths,Meat Is Murder,29,Rusholme Ruffians,validate
+the_smiths,Meat Is Murder,30,Meat Is Murder,train
+the_smiths,The Queen Is Dead,31,The Queen Is Dead,train
+the_smiths,The Queen Is Dead,32,"Frankly, Mr. Shankly",validate
+the_smiths,The Queen Is Dead,33,I Know It's Over,test
+the_smiths,The Queen Is Dead,34,Never Had No One Ever,train
+the_smiths,The Queen Is Dead,35,Cemetry Gates,train
+the_smiths,The Queen Is Dead,36,Bigmouth Strikes Again,validate
+the_smiths,The Queen Is Dead,37,The Boy with the Thorn in His Side,train
+the_smiths,The Queen Is Dead,38,Vicar in a Tutu,train
+the_smiths,The Queen Is Dead,39,There Is a Light That Never Goes Out,test
+the_smiths,The Queen Is Dead,40,Some Girls Are Bigger Than Others,train
+the_smiths,The World Won't Listen,41,Panic,train
+the_smiths,The World Won't Listen,42,London,test
+the_smiths,The World Won't Listen,43,Shakespeare's Sister,train
+the_smiths,The World Won't Listen,44,Shoplifters of the World Unite,train
+the_smiths,The World Won't Listen,45,Sheila Take a Bow,test
+the_smiths,The World Won't Listen,46,Half a Person,test
+the_smiths,The World Won't Listen,47,Stretch Out and Wait,train
+the_smiths,The World Won't Listen,48,Asleep,train
+the_smiths,The World Won't Listen,49,Rubber Ring,train
+the_smiths,The World Won't Listen,50,Oscillate Wildly,train
+the_smiths,The World Won't Listen,51,"You Just Haven't Earned It Yet, Baby",train
+the_smiths,The World Won't Listen,52,Unloveable,train
+the_smiths,Louder Than Bombs,53,Is It Really So Strange?,train
+the_smiths,Louder Than Bombs,54,Money,train
+the_smiths,"Strangeways, Here We Come",55,A Rush and a Push and the Land Is Ours,test
+the_smiths,"Strangeways, Here We Come",56,I Started Something I Couldn't Finish,train
+the_smiths,"Strangeways, Here We Come",57,Death at One's Elbow,train
+the_smiths,"Strangeways, Here We Come",58,Girlfriend in a Coma,train
+the_smiths,"Strangeways, Here We Come",59,Stop Me If You Think You've Heard This One Before,train
+the_smiths,"Strangeways, Here We Come",60,Last Night I Dreamt That Somebody Loved Me,train
+the_smiths,"Strangeways, Here We Come",61,Unhappy Birthday,train
+the_smiths,"Strangeways, Here We Come",62,Paint a Vulgar Picture,train
+the_smiths,"Strangeways, Here We Come",63,Death of a Disco Dancer,test
+the_smiths,"Strangeways, Here We Come",64,I Won't Share You,train
+the_smiths,Non-Album Singles,65,Jeane,train
+the_smiths,Non-Album Singles,66,Wonderful Woman,train
+the_smiths,Non-Album Singles,67,Ask,test
+the_smiths,Non-Album Singles,68,The Draize Train,train
+the_smiths,Non-Album Singles,69,Golden Lights,train
+the_smiths,Non-Album Singles,70,I Keep Mine Hidden,train
+the_smiths,Non-Album Singles,71,Work Is a Four-Letter Word,test
+the_smiths,Louder Than Bombs,72,Sweet and Tender Hooligan,train
+the_smiths,The World Won't Listen,73,Money Changes Everything,test
+the_who,My Generation,1,Out in the Street,train
+the_who,My Generation,2,Talkin' 'bout My Generation,train
+the_who,My Generation,3,The Good's Gone,train
+the_who,My Generation,4,La-La-La Lies,validate
+the_who,My Generation,5,Much Too Much,test
+the_who,My Generation,6,My Generation,train
+the_who,My Generation,7,The Kids Are Alright,train
+the_who,My Generation,8,"Please, Please, Please",train
+the_who,My Generation,9,It's Not True,train
+the_who,My Generation,10,I'm a Man,train
+the_who,My Generation,11,A Legal Matter,train
+the_who,My Generation,12,The Ox,test
+the_who,A Quick One,13,Run Run Run,test
+the_who,A Quick One,14,Boris the Spider,validate
+the_who,A Quick One,15,I Need You,validate
+the_who,A Quick One,16,Cobwebs and Strange,train
+the_who,A Quick One,17,Don't Look Away,train
+the_who,A Quick One,18,See My Way,validate
+the_who,A Quick One,19,So Sad About Us,train
+the_who,A Quick One,20,"A Quick One, While He's Away",train
+the_who,A Quick One,21,Whiskey Man,train
+the_who,A Quick One,22,Heat Wave,train
+the_who,The Who Sell Out,23,Armenia City in the Sky,train
+the_who,The Who Sell Out,24,Heinz Baked Beans,train
+the_who,The Who Sell Out,25,Mary Anne with the Shaky Hand,train
+the_who,The Who Sell Out,26,Odorono,train
+the_who,The Who Sell Out,27,Tattoo,test
+the_who,The Who Sell Out,28,Our Love Was,test
+the_who,The Who Sell Out,29,I Can See for Miles,validate
+the_who,The Who Sell Out,30,I Can't Reach You,test
+the_who,The Who Sell Out,31,Medac,train
+the_who,The Who Sell Out,32,Sunrise,validate
+the_who,The Who Sell Out,33,Rael 1,train
+the_who,The Who Sell Out,34,Rael 2,train
+the_who,Tommy,35,Overture,test
+the_who,Tommy,36,It's a Boy,validate
+the_who,Tommy,37,1921,train
+the_who,Tommy,38,Amazing Journey,train
+the_who,Tommy,39,Sparks,train
+the_who,Tommy,40,The Hawker,train
+the_who,Tommy,41,Pinball Wizard,train
+the_who,Tommy,42,Fiddle About,test
+the_who,Tommy,43,"Tommy, Can You Hear Me?",train
+the_who,Tommy,44,There's a Doctor,train
+the_who,Tommy,45,Go to the Mirror!,test
+the_who,Tommy,46,Smash the Mirror,test
+the_who,Tommy,47,Sensation,train
+the_who,Tommy,48,Sally Simpson,train
+the_who,Tommy,49,I'm Free,train
+the_who,Tommy,50,Welcome,train
+the_who,Tommy,51,Tommy's Holiday Camp,train
+the_who,Tommy,52,We're Not Gonna Take It,train
+the_who,Who's Next,53,Baba O'Riley,train
+the_who,Who's Next,54,Bargain,train
+the_who,Who's Next,55,Love Ain't for Keeping,test
+the_who,Who's Next,56,My Wife,train
+the_who,Who's Next,57,The Song Is Over,train
+the_who,Who's Next,58,Getting in Tune,train
+the_who,Who's Next,59,Going Mobile,train
+the_who,Who's Next,60,Behind Blue Eyes,train
+the_who,Who's Next,61,Won't Get Fooled Again,train
+the_who,Quadrophenia,62,I Am the Sea,train
+the_who,Quadrophenia,63,The Real Me,train
+the_who,Quadrophenia,64,Quadrophenia,train
+the_who,Quadrophenia,65,Cut My Hair,test
+the_who,Quadrophenia,66,The Punk and the Godfather,train
+the_who,Quadrophenia,67,I'm One,train
+the_who,Quadrophenia,68,The Dirty Jobs,train
+the_who,Quadrophenia,69,Helpless Dancer,test
+the_who,Quadrophenia,70,5:15,validate
+the_who,Quadrophenia,71,Sea and Sand,train
+the_who,Quadrophenia,72,Drowned,test
+the_who,Quadrophenia,73,Bell Boy,train
+the_who,Quadrophenia,74,Doctor Jimmy,train
+the_who,Quadrophenia,75,The Rock,train
+the_who,Quadrophenia,76,"Love, Reign o'er Me",train
+the_who,Who Are You,77,New Song,train
+the_who,Who Are You,78,Had Enough,test
+the_who,Who Are You,79,905,test
+the_who,Who Are You,80,Sister Disco,train

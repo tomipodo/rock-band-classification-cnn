@@ -1,0 +1,1259 @@
+{
+  "target_songs_per_band": 80,
+  "use_all_available_for": ["the_police", "the_smiths"],
+  "bands": {
+    "beatles": {
+      "display_name": "The Beatles",
+      "search_prefix": "The Beatles",
+      "albums": [
+        {
+          "name": "Rubber Soul",
+          "tracks": [
+            "Drive My Car",
+            "Norwegian Wood (This Bird Has Flown)",
+            "You Won't See Me",
+            "Nowhere Man",
+            "Think for Yourself",
+            "The Word",
+            "Michelle",
+            "What Goes On",
+            "Girl",
+            "In My Life"
+          ]
+        },
+        {
+          "name": "Revolver",
+          "tracks": [
+            "Taxman",
+            "Eleanor Rigby",
+            "I'm Only Sleeping",
+            "Love You To",
+            "Here, There and Everywhere",
+            "Yellow Submarine",
+            "She Said She Said",
+            "Good Day Sunshine",
+            "And Your Bird Can Sing",
+            "For No One"
+          ]
+        },
+        {
+          "name": "Sgt. Pepper's Lonely Hearts Club Band",
+          "tracks": [
+            "Sgt. Pepper's Lonely Hearts Club Band",
+            "With a Little Help from My Friends",
+            "Lucy in the Sky with Diamonds",
+            "Getting Better",
+            "Fixing a Hole",
+            "She's Leaving Home",
+            "Being for the Benefit of Mr. Kite!",
+            "Within You Without You",
+            "When I'm Sixty-Four",
+            "A Day in the Life"
+          ]
+        },
+        {
+          "name": "Abbey Road",
+          "tracks": [
+            "Come Together",
+            "Something",
+            "Maxwell's Silver Hammer",
+            "Oh! Darling",
+            "Octopus's Garden",
+            "I Want You (She's So Heavy)",
+            "Here Comes the Sun",
+            "Because",
+            "You Never Give Me Your Money",
+            "Golden Slumbers"
+          ]
+        },
+        {
+          "name": "Help!",
+          "tracks": [
+            "Help!",
+            "The Night Before",
+            "You've Got to Hide Your Love Away",
+            "I Need You",
+            "You're Going to Lose That Girl",
+            "Ticket to Ride",
+            "Act Naturally",
+            "It's Only Love",
+            "You Like Me Too Much",
+            "Tell Me What You See"
+          ]
+        },
+        {
+          "name": "A Hard Day's Night",
+          "tracks": [
+            "A Hard Day's Night",
+            "I Should Have Known Better",
+            "If I Fell",
+            "And I Love Her",
+            "Can't Buy Me Love",
+            "Any Time at All",
+            "I'll Cry Instead",
+            "Things We Said Today",
+            "I'm Happy Just to Dance with You",
+            "Tell Me Why"
+          ]
+        },
+        {
+          "name": "Beatles for Sale",
+          "tracks": [
+            "No Reply",
+            "I'm a Loser",
+            "Baby's in Black",
+            "Rock and Roll Music",
+            "I'll Follow the Sun",
+            "Eight Days a Week",
+            "Every Little Thing",
+            "I Don't Want to Spoil the Party",
+            "What You're Doing",
+            "Honey Don't"
+          ]
+        },
+        {
+          "name": "Let It Be",
+          "tracks": [
+            "Two of Us",
+            "Dig a Pony",
+            "Across the Universe",
+            "I Me Mine",
+            "Let It Be",
+            "I've Got a Feeling",
+            "One After 909",
+            "The Long and Winding Road",
+            "Get Back",
+            "For You Blue"
+          ]
+        }
+      ]
+    },
+    "black_sabbath": {
+      "display_name": "Black Sabbath",
+      "search_prefix": "Black Sabbath",
+      "albums": [
+        {
+          "name": "Black Sabbath",
+          "tracks": [
+            "Black Sabbath",
+            "The Wizard",
+            "Behind the Wall of Sleep",
+            "N.I.B.",
+            "Evil Woman",
+            "Sleeping Village",
+            "Warning"
+          ]
+        },
+        {
+          "name": "Paranoid",
+          "tracks": [
+            "War Pigs",
+            "Paranoid",
+            "Planet Caravan",
+            "Iron Man",
+            "Electric Funeral",
+            "Hand of Doom",
+            "Rat Salad",
+            "Fairies Wear Boots"
+          ]
+        },
+        {
+          "name": "Master of Reality",
+          "tracks": [
+            "Sweet Leaf",
+            "After Forever",
+            "Children of the Grave",
+            "Orchid",
+            "Lord of This World",
+            "Solitude",
+            "Into the Void"
+          ]
+        },
+        {
+          "name": "Vol. 4",
+          "tracks": [
+            "Wheels of Confusion",
+            "Tomorrow's Dream",
+            "Changes",
+            "Supernaut",
+            "Snowblind",
+            "Cornucopia",
+            "Laguna Sunrise",
+            "St. Vitus' Dance",
+            "Under the Sun"
+          ]
+        },
+        {
+          "name": "Sabbath Bloody Sabbath",
+          "tracks": [
+            "Sabbath Bloody Sabbath",
+            "A National Acrobat",
+            "Sabbra Cadabra",
+            "Killing Yourself to Live",
+            "Who Are You?",
+            "Looking for Today",
+            "Spiral Architect"
+          ]
+        },
+        {
+          "name": "Sabotage",
+          "tracks": [
+            "Hole in the Sky",
+            "Symptom of the Universe",
+            "Megalomania",
+            "The Thrill of It All",
+            "Supertzar",
+            "Am I Going Insane (Radio)",
+            "The Writ"
+          ]
+        },
+        {
+          "name": "Technical Ecstasy",
+          "tracks": [
+            "Back Street Kids",
+            "It's Alright",
+            "Rock 'n' Roll Doctor",
+            "She's Gone",
+            "Gypsy",
+            "All Moving Parts (Stand Still)",
+            "Dirty Women"
+          ]
+        },
+        {
+          "name": "Never Say Die!",
+          "tracks": [
+            "Never Say Die",
+            "Johnny Blade",
+            "Junior's Eyes",
+            "A Hard Road",
+            "Shock Wave",
+            "Air Dance",
+            "Over to You",
+            "Breakout",
+            "Swinging the Chain"
+          ]
+        },
+        {
+          "name": "Heaven and Hell",
+          "tracks": [
+            "Neon Knights",
+            "Children of the Sea",
+            "Lady Evil",
+            "Heaven and Hell",
+            "Wishing Well",
+            "Die Young",
+            "Walk Away",
+            "Lonely Is the Word"
+          ]
+        },
+        {
+          "name": "Mob Rules",
+          "tracks": [
+            "Turn Up the Night",
+            "Voodoo",
+            "The Sign of the Southern Cross",
+            "E5150",
+            "The Mob Rules",
+            "Country Girl",
+            "Slipping Away",
+            "Falling Off the Edge of the World",
+            "Over and Over"
+          ]
+        }
+      ]
+    },
+    "pink_floyd": {
+      "display_name": "Pink Floyd",
+      "search_prefix": "Pink Floyd",
+      "albums": [
+        {
+          "name": "The Piper at the Gates of Dawn",
+          "tracks": [
+            "Astronomy Domine",
+            "Lucifer Sam",
+            "Matilda Mother",
+            "Pow R. Toc H.",
+            "Take Up Thy Stethoscope and Walk",
+            "Interstellar Overdrive",
+            "The Gnome",
+            "Chapter 24",
+            "Scarecrow",
+            "Bike"
+          ]
+        },
+        {
+          "name": "A Saucerful of Secrets",
+          "tracks": [
+            "Let There Be More Light",
+            "Remember a Day",
+            "Set the Controls for the Heart of the Sun",
+            "Corporal Clegg",
+            "A Saucerful of Secrets",
+            "See-Saw",
+            "Jugband Blues"
+          ]
+        },
+        {
+          "name": "Meddle",
+          "tracks": [
+            "One of These Days",
+            "A Pillow of Winds",
+            "Fearless",
+            "San Tropez",
+            "Seamus",
+            "Echoes"
+          ]
+        },
+        {
+          "name": "Obscured by Clouds",
+          "tracks": [
+            "Obscured by Clouds",
+            "When You're In",
+            "Burning Bridges",
+            "The Gold It's in the...",
+            "Wot's... Uh the Deal",
+            "Mudmen",
+            "Childhood's End",
+            "Free Four",
+            "Stay",
+            "Absolutely Curtains"
+          ]
+        },
+        {
+          "name": "The Dark Side of the Moon",
+          "tracks": [
+            "Speak to Me",
+            "Breathe (In the Air)",
+            "On the Run",
+            "Time",
+            "The Great Gig in the Sky",
+            "Money",
+            "Us and Them",
+            "Any Colour You Like",
+            "Brain Damage",
+            "Eclipse"
+          ]
+        },
+        {
+          "name": "Wish You Were Here",
+          "tracks": [
+            "Shine On You Crazy Diamond (Parts I-V)",
+            "Welcome to the Machine",
+            "Have a Cigar",
+            "Wish You Were Here",
+            "Shine On You Crazy Diamond (Parts VI-IX)"
+          ]
+        },
+        {
+          "name": "Animals",
+          "tracks": [
+            "Pigs on the Wing 1",
+            "Dogs",
+            "Pigs (Three Different Ones)",
+            "Sheep",
+            "Pigs on the Wing 2"
+          ]
+        },
+        {
+          "name": "The Wall",
+          "tracks": [
+            "In the Flesh?",
+            "The Thin Ice",
+            "Another Brick in the Wall, Pt. 1",
+            "The Happiest Days of Our Lives",
+            "Another Brick in the Wall, Pt. 2",
+            "Mother",
+            "Goodbye Blue Sky",
+            "Young Lust",
+            "Comfortably Numb",
+            "Hey You",
+            "Run Like Hell",
+            "Waiting for the Worms",
+            "Stop",
+            "The Trial",
+            "Outside the Wall"
+          ]
+        },
+        {
+          "name": "The Final Cut",
+          "tracks": [
+            "The Post War Dream",
+            "Your Possible Pasts",
+            "The Hero's Return",
+            "The Gunner's Dream",
+            "Paranoid Eyes",
+            "The Fletcher Memorial Home",
+            "Southampton Dock",
+            "The Final Cut",
+            "Not Now John",
+            "Two Suns in the Sunset"
+          ]
+        }
+      ]
+    },
+    "queen": {
+      "display_name": "Queen",
+      "search_prefix": "Queen",
+      "albums": [
+        {
+          "name": "Queen",
+          "tracks": [
+            "Keep Yourself Alive",
+            "Doing All Right",
+            "Great King Rat",
+            "Modern Times Rock 'n' Roll",
+            "Son and Daughter",
+            "Jesus",
+            "Seven Seas of Rhye"
+          ]
+        },
+        {
+          "name": "Queen II",
+          "tracks": [
+            "Procession",
+            "Father to Son",
+            "White Queen (As It Began)",
+            "Some Day One Day",
+            "The Loser in the End",
+            "Ogre Battle",
+            "The Fairy Feller's Master-Stroke",
+            "Nevermore",
+            "The March of the Black Queen",
+            "Funny How Love Is"
+          ]
+        },
+        {
+          "name": "Sheer Heart Attack",
+          "tracks": [
+            "Brighton Rock",
+            "Killer Queen",
+            "Tenement Funster",
+            "Flick of the Wrist",
+            "Lily of the Valley",
+            "Now I'm Here",
+            "In the Lap of the Gods",
+            "Stone Cold Crazy",
+            "Dear Friends",
+            "Misfire",
+            "Bring Back That Leroy Brown",
+            "She Makes Me (Stormtrooper in Stilettoes)"
+          ]
+        },
+        {
+          "name": "A Night at the Opera",
+          "tracks": [
+            "Death on Two Legs (Dedicated to...)",
+            "Lazing on a Sunday Afternoon",
+            "I'm in Love with My Car",
+            "You're My Best Friend",
+            "'39",
+            "Sweet Lady",
+            "Seaside Rendezvous",
+            "The Prophet's Song",
+            "Love of My Life",
+            "Bohemian Rhapsody"
+          ]
+        },
+        {
+          "name": "A Day at the Races",
+          "tracks": [
+            "Tie Your Mother Down",
+            "You Take My Breath Away",
+            "Long Away",
+            "The Millionaire Waltz",
+            "You and I",
+            "Somebody to Love",
+            "White Man",
+            "Good Old-Fashioned Lover Boy",
+            "Drowse",
+            "Teo Torriatte (Let Us Cling Together)"
+          ]
+        },
+        {
+          "name": "News of the World",
+          "tracks": [
+            "We Will Rock You",
+            "We Are the Champions",
+            "Sheer Heart Attack",
+            "All Dead, All Dead",
+            "Spread Your Wings",
+            "Fight from the Inside",
+            "Get Down, Make Love",
+            "Sleeping on the Sidewalk",
+            "Who Needs You",
+            "It's Late",
+            "My Melancholy Blues"
+          ]
+        },
+        {
+          "name": "Jazz",
+          "tracks": [
+            "Mustapha",
+            "Fat Bottomed Girls",
+            "Jealousy",
+            "Bicycle Race",
+            "If You Can't Beat Them",
+            "Let Me Entertain You",
+            "Dead on Time",
+            "In Only Seven Days",
+            "Dreamer's Ball",
+            "Fun It",
+            "Leaving Home Ain't Easy",
+            "Don't Stop Me Now",
+            "More of That Jazz"
+          ]
+        },
+        {
+          "name": "The Game",
+          "tracks": [
+            "Play the Game",
+            "Dragon Attack",
+            "Another One Bites the Dust",
+            "Need Your Loving Tonight",
+            "Crazy Little Thing Called Love",
+            "Rock It (Prime Jive)",
+            "Don't Try Suicide",
+            "Sail Away Sweet Sister",
+            "Coming Soon",
+            "Save Me"
+          ]
+        }
+      ]
+    },
+    "rolling_stones": {
+      "display_name": "The Rolling Stones",
+      "search_prefix": "The Rolling Stones",
+      "albums": [
+        {
+          "name": "Beggars Banquet",
+          "tracks": [
+            "Sympathy for the Devil",
+            "No Expectations",
+            "Dear Doctor",
+            "Parachute Woman",
+            "Jigsaw Puzzle",
+            "Street Fighting Man",
+            "Prodigal Son",
+            "Stray Cat Blues",
+            "Factory Girl",
+            "Salt of the Earth"
+          ]
+        },
+        {
+          "name": "Let It Bleed",
+          "tracks": [
+            "Gimme Shelter",
+            "Love in Vain",
+            "Let It Bleed",
+            "Midnight Rambler",
+            "You Got the Silver",
+            "Monkey Man",
+            "You Can't Always Get What You Want"
+          ]
+        },
+        {
+          "name": "Sticky Fingers",
+          "tracks": [
+            "Brown Sugar",
+            "Sway",
+            "Wild Horses",
+            "Can't You Hear Me Knocking",
+            "You Gotta Move",
+            "Bitch",
+            "I Got the Blues",
+            "Sister Morphine",
+            "Dead Flowers",
+            "Moonlight Mile"
+          ]
+        },
+        {
+          "name": "Exile on Main St.",
+          "tracks": [
+            "Rocks Off",
+            "Rip This Joint",
+            "Shake Your Hips",
+            "Casino Boogie",
+            "Tumbling Dice",
+            "Sweet Virginia",
+            "Torn and Frayed",
+            "Sweet Black Angel",
+            "Loving Cup",
+            "Happy",
+            "Turd on the Run",
+            "Ventilator Blues",
+            "I Just Want to See His Face",
+            "Let It Loose",
+            "All Down the Line",
+            "Stop Breaking Down",
+            "Shine a Light",
+            "Soul Survivor"
+          ]
+        },
+        {
+          "name": "Goats Head Soup",
+          "tracks": [
+            "Dancing with Mr. D",
+            "100 Years Ago",
+            "Coming Down Again",
+            "Doo Doo Doo Doo Doo (Heartbreaker)",
+            "Angie",
+            "Silver Train",
+            "Hide Your Love",
+            "Winter",
+            "Can You Hear the Music?",
+            "Star Star"
+          ]
+        },
+        {
+          "name": "Some Girls",
+          "tracks": [
+            "Miss You",
+            "When the Whip Comes Down",
+            "Just My Imagination (Running Away with Me)",
+            "Some Girls",
+            "Lies",
+            "Far Away Eyes",
+            "Respectable",
+            "Before They Make Me Run",
+            "Beast of Burden",
+            "Shattered"
+          ]
+        },
+        {
+          "name": "Tattoo You",
+          "tracks": [
+            "Start Me Up",
+            "Hang Fire",
+            "Slave",
+            "Little T&A",
+            "Black Limousine",
+            "Neighbours",
+            "Worried About You",
+            "Tops",
+            "Heaven",
+            "No Use in Crying",
+            "Waiting on a Friend"
+          ]
+        },
+        {
+          "name": "Emotional Rescue",
+          "tracks": [
+            "Dance (Pt. 1)",
+            "Summer Romance",
+            "Send It to Me",
+            "Let Me Go",
+            "Indian Girl",
+            "Where the Boys Go",
+            "Down in the Hole",
+            "Emotional Rescue",
+            "She's So Cold",
+            "All About You"
+          ]
+        }
+      ]
+    },
+    "siouxsie_and_the_banshees": {
+      "display_name": "Siouxsie and the Banshees",
+      "search_prefix": "Siouxsie and the Banshees",
+      "albums": [
+        {
+          "name": "The Scream",
+          "tracks": [
+            "Pure",
+            "Jigsaw Feeling",
+            "Overground",
+            "Carcass",
+            "Helter Skelter",
+            "Mirage",
+            "Metal Postcard (Mittageisen)",
+            "Nicotine Stain",
+            "Suburban Relapse",
+            "Switch"
+          ]
+        },
+        {
+          "name": "Join Hands",
+          "tracks": [
+            "Poppy Day",
+            "Regal Zone",
+            "Placebo Effect",
+            "Icon",
+            "Premature Burial",
+            "Playground Twist",
+            "Mother / Oh Mein Papa",
+            "The Lord's Prayer"
+          ]
+        },
+        {
+          "name": "Kaleidoscope",
+          "tracks": [
+            "Happy House",
+            "Tenant",
+            "Trophy",
+            "Hybrid",
+            "Clockface",
+            "Lunar Camel",
+            "Christine",
+            "Desert Kisses",
+            "Red Light",
+            "Paradise Place",
+            "Skin"
+          ]
+        },
+        {
+          "name": "Juju",
+          "tracks": [
+            "Spellbound",
+            "Into the Light",
+            "Arabian Knights",
+            "Halloween",
+            "Monitor",
+            "Night Shift",
+            "Sin in My Heart",
+            "Head Cut",
+            "Voodoo Dolly"
+          ]
+        },
+        {
+          "name": "A Kiss in the Dreamhouse",
+          "tracks": [
+            "Cascade",
+            "Green Fingers",
+            "Obsession",
+            "She's a Carnival",
+            "Circle",
+            "Melt!",
+            "Painted Bird",
+            "Cocoon",
+            "Slowdive"
+          ]
+        },
+        {
+          "name": "Hyæna",
+          "tracks": [
+            "Dazzle",
+            "We Hunger",
+            "Take Me Back",
+            "Belladonna",
+            "Swimming Horses",
+            "Bring Me the Head of the Preacher Man",
+            "Running Town",
+            "Pointing Bone",
+            "Blow the House Down"
+          ]
+        },
+        {
+          "name": "Tinderbox",
+          "tracks": [
+            "Candyman",
+            "The Sweetest Chill",
+            "This Unrest",
+            "Cities in Dust",
+            "Cannons",
+            "Party's Fall",
+            "92°",
+            "Lands End"
+          ]
+        },
+        {
+          "name": "Peepshow",
+          "tracks": [
+            "Peek-A-Boo",
+            "The Killing Jar",
+            "Scarecrow",
+            "Carousel",
+            "Ornaments of Gold",
+            "Turn to Stone",
+            "Rawhead and Bloody Bones",
+            "Rhapsody"
+          ]
+        },
+        {
+          "name": "Superstition",
+          "tracks": [
+            "Kiss Them for Me",
+            "Fear (of the Unknown)",
+            "Cry",
+            "Drifter",
+            "Little Sister",
+            "Silver Waterfalls",
+            "Softly",
+            "Sick Child",
+            "Hang Me High",
+            "Bedtime Story"
+          ]
+        },
+        {
+          "name": "Through the Looking Glass",
+          "tracks": [
+            "This Wheel's on Fire",
+            "Trust in Me",
+            "This Town Ain't Big Enough for Both of Us",
+            "Hall of Mirrors",
+            "Strange Fruit",
+            "You're Lost Little Girl",
+            "The Passenger",
+            "Gun",
+            "Sea Breezes",
+            "Little Johnny Jewel"
+          ]
+        },
+        {
+          "name": "Non-Album Singles",
+          "tracks": [
+            "Fireworks",
+            "Dear Prudence",
+            "Israel",
+            "Stargazer",
+            "The Last Beat of My Heart",
+            "Song from the Edge of the World"
+          ]
+        }
+      ]
+    },
+    "the_clash": {
+      "display_name": "The Clash",
+      "search_prefix": "The Clash",
+      "albums": [
+        {
+          "name": "The Clash",
+          "tracks": [
+            "Clash City Rockers",
+            "I'm So Bored with the U.S.A.",
+            "White Riot",
+            "Remote Control",
+            "Hate and War",
+            "What's My Name",
+            "Deny",
+            "Cheat",
+            "Protex Blue",
+            "Police & Thieves",
+            "Jail Guitar Doors"
+          ]
+        },
+        {
+          "name": "Give 'Em Enough Rope",
+          "tracks": [
+            "Safe European Home",
+            "English Civil War",
+            "Tommy Gun",
+            "Julie's in the Drug Squad",
+            "Last Gang in Town",
+            "Guns on the Roof",
+            "Drug-Stabbing Time",
+            "All the Young Punks (New Boots and Contracts)",
+            "Cheapskate",
+            "Stay Free",
+            "(White Man) In Hammersmith Palais"
+          ]
+        },
+        {
+          "name": "London Calling",
+          "tracks": [
+            "London Calling",
+            "Brand New Cadillac",
+            "Jimmy Jazz",
+            "Hateful",
+            "Rudie Can't Fail",
+            "Spanish Bombs",
+            "The Right Profile",
+            "Lost in the Supermarket",
+            "Clampdown",
+            "The Guns of Brixton",
+            "Wrong 'Em Boyo",
+            "Death or Glory",
+            "Koka Kola",
+            "The Card Cheat",
+            "Revolution Rock",
+            "Train in Vain (Stand by Me)"
+          ]
+        },
+        {
+          "name": "Sandinista!",
+          "tracks": [
+            "The Magnificent Seven",
+            "Hitsville U.K.",
+            "Junco Partner",
+            "Ivan Meets G.I. Joe",
+            "The Leader",
+            "Something About England",
+            "Rebel Waltz",
+            "Look Here",
+            "The Crooked Beat",
+            "Somebody Got Murdered",
+            "One More Time",
+            "Lightning Strikes (Not Once but Twice)",
+            "Up in Heaven (Not Only Here)",
+            "Corner Soul",
+            "Let's Go Crazy",
+            "If Music Could Talk",
+            "Police on My Back",
+            "Midnight Log",
+            "The Equaliser",
+            "The Call Up"
+          ]
+        },
+        {
+          "name": "Combat Rock",
+          "tracks": [
+            "Know Your Rights",
+            "Should I Stay or Should I Go",
+            "Rock the Casbah",
+            "Red Angel Dragnet",
+            "Straight to Hell",
+            "Overpowered by Funk",
+            "Atom Tan",
+            "Sean Flynn",
+            "Ghetto Defendant",
+            "Inoculated City",
+            "Death Is a Star"
+          ]
+        },
+        {
+          "name": "Cut the Crap",
+          "tracks": [
+            "This Is England",
+            "North and South",
+            "We Are the Clash",
+            "Dictator",
+            "Movers and Shakers",
+            "Life Is Wild",
+            "Fingerpoppin'",
+            "Play to Win",
+            "Three Card Trick",
+            "Dirty Punk"
+          ]
+        }
+      ]
+    },
+    "the_police": {
+      "display_name": "The Police",
+      "search_prefix": "The Police",
+      "albums": [
+        {
+          "name": "Outlandos d'Amour",
+          "tracks": [
+            "Peanuts",
+            "Can't Stand Losing You",
+            "Roxanne",
+            "Hole in My Life",
+            "Deathwish",
+            "So Lonely",
+            "Next to You",
+            "Be My Girl - Sally",
+            "Truth Hits Everybody",
+            "Born in the 50s",
+            "Masoko Tanga"
+          ]
+        },
+        {
+          "name": "Reggatta de Blanc",
+          "tracks": [
+            "Message in a Bottle",
+            "Reggatta de Blanc",
+            "It's Alright for You",
+            "Bring on the Night",
+            "On Any Other Day",
+            "The Bed's Too Big Without You",
+            "Contact",
+            "Does Everyone Stare",
+            "No Time This Time",
+            "Walking on the Moon"
+          ]
+        },
+        {
+          "name": "Zenyatta Mondatta",
+          "tracks": [
+            "Don't Stand So Close to Me",
+            "Driven to Tears",
+            "When the World Is Running Down, You Make the Best of What's Still Around",
+            "Canary in a Coalmine",
+            "Voices Inside My Head",
+            "Bombs Away",
+            "De Do Do Do, De Da Da Da",
+            "Behind My Camel",
+            "Man in a Suitcase",
+            "Shadows in the Rain",
+            "The Other Way of Stopping"
+          ]
+        },
+        {
+          "name": "Ghost in the Machine",
+          "tracks": [
+            "Spirits in the Material World",
+            "Every Little Thing She Does Is Magic",
+            "Invisible Sun",
+            "Hungry for You (J'aurais Toujours Faim de Toi)",
+            "Demolition Man",
+            "Rehumanize Yourself",
+            "One World (Not Three)",
+            "Omegaman",
+            "Secret Journey",
+            "Darkness",
+            "Too Much Information"
+          ]
+        },
+        {
+          "name": "Synchronicity",
+          "tracks": [
+            "Synchronicity I",
+            "Walking in Your Footsteps",
+            "O My God",
+            "Mother",
+            "Miss Gradenko",
+            "Every Breath You Take",
+            "King of Pain",
+            "Wrapped Around Your Finger",
+            "Tea in the Sahara",
+            "Synchronicity II"
+          ]
+        }
+      ]
+    },
+    "the_smiths": {
+      "display_name": "The Smiths",
+      "search_prefix": "The Smiths",
+      "albums": [
+        {
+          "name": "The Smiths",
+          "tracks": [
+            "Reel Around the Fountain",
+            "Handsome Devil",
+            "Miserable Lie",
+            "Pretty Girls Make Graves",
+            "The Hand That Rocks the Cradle",
+            "This Charming Man",
+            "Still Ill",
+            "Hand in Glove",
+            "What Difference Does It Make?",
+            "These Things Take Time",
+            "You've Got Everything Now",
+            "Accept Yourself",
+            "I Don't Owe You Anything",
+            "Suffer Little Children"
+          ]
+        },
+        {
+          "name": "Hatful of Hollow",
+          "tracks": [
+            "William, It Was Really Nothing",
+            "This Night Has Opened My Eyes",
+            "Girl Afraid",
+            "Back to the Old House",
+            "Please, Please, Please, Let Me Get What I Want",
+            "Heaven Knows I'm Miserable Now"
+          ]
+        },
+        {
+          "name": "Meat Is Murder",
+          "tracks": [
+            "The Headmaster Ritual",
+            "I Want the One I Can't Have",
+            "What She Said",
+            "That Joke Isn't Funny Anymore",
+            "How Soon Is Now?",
+            "Nowhere Fast",
+            "Well I Wonder",
+            "Barbarism Begins at Home",
+            "Rusholme Ruffians",
+            "Meat Is Murder"
+          ]
+        },
+        {
+          "name": "The Queen Is Dead",
+          "tracks": [
+            "The Queen Is Dead",
+            "Frankly, Mr. Shankly",
+            "I Know It's Over",
+            "Never Had No One Ever",
+            "Cemetry Gates",
+            "Bigmouth Strikes Again",
+            "The Boy with the Thorn in His Side",
+            "Vicar in a Tutu",
+            "There Is a Light That Never Goes Out",
+            "Some Girls Are Bigger Than Others"
+          ]
+        },
+        {
+          "name": "The World Won't Listen",
+          "tracks": [
+            "Panic",
+            "London",
+            "Shakespeare's Sister",
+            "Shoplifters of the World Unite",
+            "Sheila Take a Bow",
+            "Half a Person",
+            "Stretch Out and Wait",
+            "Asleep",
+            "Rubber Ring",
+            "Oscillate Wildly",
+            "You Just Haven't Earned It Yet, Baby",
+            "Unloveable"
+          ]
+        },
+        {
+          "name": "Louder Than Bombs",
+          "tracks": [
+            "Is It Really So Strange?",
+            "Money"
+          ]
+        },
+        {
+          "name": "Strangeways, Here We Come",
+          "tracks": [
+            "A Rush and a Push and the Land Is Ours",
+            "I Started Something I Couldn't Finish",
+            "Death at One's Elbow",
+            "Girlfriend in a Coma",
+            "Stop Me If You Think You've Heard This One Before",
+            "Last Night I Dreamt That Somebody Loved Me",
+            "Unhappy Birthday",
+            "Paint a Vulgar Picture",
+            "Death of a Disco Dancer",
+            "I Won't Share You"
+          ]
+        }
+      ]
+    },
+    "the_who": {
+      "display_name": "The Who",
+      "search_prefix": "The Who",
+      "albums": [
+        {
+          "name": "My Generation",
+          "tracks": [
+            "Out in the Street",
+            "Talkin' 'bout My Generation",
+            "The Good's Gone",
+            "La-La-La Lies",
+            "Much Too Much",
+            "My Generation",
+            "The Kids Are Alright",
+            "Please, Please, Please",
+            "It's Not True",
+            "I'm a Man",
+            "A Legal Matter",
+            "The Ox"
+          ]
+        },
+        {
+          "name": "A Quick One",
+          "tracks": [
+            "Run Run Run",
+            "Boris the Spider",
+            "I Need You",
+            "Cobwebs and Strange",
+            "Don't Look Away",
+            "See My Way",
+            "So Sad About Us",
+            "A Quick One, While He's Away",
+            "Whiskey Man",
+            "Heat Wave"
+          ]
+        },
+        {
+          "name": "The Who Sell Out",
+          "tracks": [
+            "Armenia City in the Sky",
+            "Heinz Baked Beans",
+            "Mary Anne with the Shaky Hand",
+            "Odorono",
+            "Tattoo",
+            "Our Love Was",
+            "I Can See for Miles",
+            "I Can't Reach You",
+            "Medac",
+            "Sunrise",
+            "Rael 1",
+            "Rael 2"
+          ]
+        },
+        {
+          "name": "Tommy",
+          "tracks": [
+            "Overture",
+            "It's a Boy",
+            "1921",
+            "Amazing Journey",
+            "Sparks",
+            "The Hawker",
+            "Pinball Wizard",
+            "Fiddle About",
+            "Tommy, Can You Hear Me?",
+            "There's a Doctor",
+            "Go to the Mirror!",
+            "Smash the Mirror",
+            "Sensation",
+            "Sally Simpson",
+            "I'm Free",
+            "Welcome",
+            "Tommy's Holiday Camp",
+            "We're Not Gonna Take It"
+          ]
+        },
+        {
+          "name": "Who's Next",
+          "tracks": [
+            "Baba O'Riley",
+            "Bargain",
+            "Love Ain't for Keeping",
+            "My Wife",
+            "The Song Is Over",
+            "Getting in Tune",
+            "Going Mobile",
+            "Behind Blue Eyes",
+            "Won't Get Fooled Again"
+          ]
+        },
+        {
+          "name": "Quadrophenia",
+          "tracks": [
+            "I Am the Sea",
+            "The Real Me",
+            "Quadrophenia",
+            "Cut My Hair",
+            "The Punk and the Godfather",
+            "I'm One",
+            "The Dirty Jobs",
+            "Helpless Dancer",
+            "5:15",
+            "Sea and Sand",
+            "Drowned",
+            "Bell Boy",
+            "Doctor Jimmy",
+            "The Rock",
+            "Love, Reign o'er Me"
+          ]
+        },
+        {
+          "name": "Who Are You",
+          "tracks": [
+            "New Song",
+            "Had Enough",
+            "905",
+            "Sister Disco",
+            "Music Must Change",
+            "Trick of the Light",
+            "Guitar and Pen",
+            "Love Is Coming Down",
+            "Who Are You"
+          ]
+        },
+        {
+          "name": "Face Dances",
+          "tracks": [
+            "You Better You Bet",
+            "Don't Let Go the Coat",
+            "Cache Cache",
+            "The Quiet One",
+            "Did You Steal My Money?",
+            "How Can You Do It Alone",
+            "Daily Records",
+            "You",
+            "Another Tricky Day"
+          ]
+        }
+      ]
+    }
+  }
+}

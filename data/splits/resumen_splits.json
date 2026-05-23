@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "test": 0.2,
+    "validate": 0.1
+  },
+  "bands": {
+    "beatles": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "black_sabbath": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "pink_floyd": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "queen": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "rolling_stones": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "siouxsie_and_the_banshees": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "the_clash": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    },
+    "the_police": {
+      "train": 51,
+      "test": 15,
+      "validate": 7
+    },
+    "the_smiths": {
+      "train": 51,
+      "test": 15,
+      "validate": 7
+    },
+    "the_who": {
+      "train": 56,
+      "test": 16,
+      "validate": 8
+    }
+  },
+  "totals": {
+    "train": 550,
+    "validate": 78,
+    "test": 158
+  },
+  "songs": 786
+}

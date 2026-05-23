@@ -1,0 +1,33 @@
+{
+  "total_songs": 786,
+  "ok_songs": 786,
+  "err_songs": 0,
+  "total_files": 9432,
+  "by_split": {
+    "train": 6600,
+    "validate": 1416,
+    "test": 1416
+  },
+  "by_band": {
+    "beatles": 960,
+    "black_sabbath": 960,
+    "pink_floyd": 960,
+    "queen": 960,
+    "rolling_stones": 960,
+    "siouxsie_and_the_banshees": 960,
+    "the_clash": 960,
+    "the_police": 876,
+    "the_smiths": 876,
+    "the_who": 960
+  },
+  "errors": [],
+  "output_dir": "data/spectrograms_12w",
+  "params": {
+    "sr": 22050,
+    "duration": 30.0,
+    "hop_length": 512,
+    "n_mels": 128,
+    "width": 1292,
+    "windows_per_song": 12
+  }
+}

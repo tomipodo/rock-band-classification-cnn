@@ -1,0 +1,16 @@
+{
+  "estado": "completado",
+  "total_songs": 786,
+  "ok": 786,
+  "err": 0,
+  "files": 9432,
+  "params": {
+    "sr": 22050,
+    "duration": 30.0,
+    "hop_length": 512,
+    "n_mels": 128,
+    "width": 1292,
+    "windows_per_song": 12
+  },
+  "procesadas": 786
+}

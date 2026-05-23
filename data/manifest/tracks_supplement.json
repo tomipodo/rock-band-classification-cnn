@@ -1,0 +1,47 @@
+{
+  "black_sabbath": [
+    {"album": "Dehumanizer", "title": "Computer God"},
+    {"album": "Dehumanizer", "title": "After All (The Dead)"}
+  ],
+  "pink_floyd": [
+    {"album": "More", "title": "Green Is the Colour"},
+    {"album": "More", "title": "Cymbaline"}
+  ],
+  "the_clash": [
+    {"album": "Black Market Clash", "title": "Armagideon Time"},
+    {"album": "London Calling (Singles)", "title": "Capital Radio One"}
+  ],
+  "the_police": [
+    {"album": "Non-Album Singles", "title": "Fall Out"},
+    {"album": "Non-Album Singles", "title": "Friends"},
+    {"album": "Non-Album Singles", "title": "A Sermon"},
+    {"album": "Non-Album Singles", "title": "Nothing Achieving"},
+    {"album": "Non-Album Singles", "title": "Dead End Job"},
+    {"album": "Non-Album Singles", "title": "Visions of the Night"},
+    {"album": "Non-Album Singles", "title": "Landlord"},
+    {"album": "Non-Album Singles", "title": "Flexible Strategies"},
+    {"album": "Non-Album Singles", "title": "Murder by Numbers"},
+    {"album": "Non-Album Singles", "title": "I Can't Take Losing You"},
+    {"album": "Message in a Box", "title": "Low Life"},
+    {"album": "Message in a Box", "title": "Shambelle"},
+    {"album": "Message in a Box", "title": "Someone to Talk To"},
+    {"album": "Message in a Box", "title": "Once Upon a Daydream"},
+    {"album": "Message in a Box", "title": "Needles and Pins"},
+    {"album": "Message in a Box", "title": "I Roved Out"},
+    {"album": "Message in a Box", "title": "Bomb Factory"},
+    {"album": "Brimstone and Treacle", "title": "How Stupid Mr. Bates"},
+    {"album": "Brimstone and Treacle", "title": "I Burn for You"},
+    {"album": "Brimstone and Treacle", "title": "A Kind of Loving"}
+  ],
+  "the_smiths": [
+    {"album": "Non-Album Singles", "title": "Jeane"},
+    {"album": "Non-Album Singles", "title": "Wonderful Woman"},
+    {"album": "Non-Album Singles", "title": "Ask"},
+    {"album": "Non-Album Singles", "title": "The Draize Train"},
+    {"album": "Non-Album Singles", "title": "Golden Lights"},
+    {"album": "Non-Album Singles", "title": "I Keep Mine Hidden"},
+    {"album": "Non-Album Singles", "title": "Work Is a Four-Letter Word"},
+    {"album": "Louder Than Bombs", "title": "Sweet and Tender Hooligan"},
+    {"album": "The World Won't Listen", "title": "Money Changes Everything"}
+  ]
+}

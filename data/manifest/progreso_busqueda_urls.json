@@ -1,0 +1,18 @@
+{
+  "estado": "completado",
+  "procesadas": 12,
+  "total": 12,
+  "stats": {
+    "aceptada_alta": 12,
+    "aceptada_score": 0,
+    "rechazada_titulo": 0,
+    "rechazada_titulo_debil": 0,
+    "rechazada_live": 0,
+    "revisar_manual": 0,
+    "sin_resultados": 0
+  },
+  "workers": 14,
+  "modo": "profundo",
+  "updated_at": "2026-05-18 21:23:07",
+  "urls_en_csv": 786
+}

@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+keras==3.14.1
+librosa==0.11.0
+numpy==2.4.4
+pandas==3.0.3
+scikit-learn==1.8.0
+matplotlib==3.10.9
+certifi==2026.4.22
+yt-dlp==2026.3.17

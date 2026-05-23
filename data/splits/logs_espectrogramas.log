@@ -1,0 +1,5 @@
+Espectrogramas en: /Users/tomi/Documents/UTN/IA/TP2/data/spectrograms
+Resumen: /Users/tomi/Documents/UTN/IA/TP2/data/splits/resumen_espectrogramas.json
+Canciones OK: 786/786
+Archivos .npy: 2358
+Por split: {'train': 1650, 'validate': 354, 'test': 354}

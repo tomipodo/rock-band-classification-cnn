@@ -1,0 +1,81 @@
+{
+  "target_songs_per_band": 80,
+  "use_all_available_for": [
+    "the_police",
+    "the_smiths"
+  ],
+  "total_rows": 786,
+  "bands": [
+    {
+      "band": "beatles",
+      "available_unique": 80,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "black_sabbath",
+      "available_unique": 80,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "pink_floyd",
+      "available_unique": 80,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "queen",
+      "available_unique": 83,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "rolling_stones",
+      "available_unique": 86,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "siouxsie_and_the_banshees",
+      "available_unique": 98,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "the_clash",
+      "available_unique": 81,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    },
+    {
+      "band": "the_police",
+      "available_unique": 73,
+      "target": 80,
+      "action": "all_available",
+      "final_count": 73
+    },
+    {
+      "band": "the_smiths",
+      "available_unique": 73,
+      "target": 80,
+      "action": "all_available",
+      "final_count": 73
+    },
+    {
+      "band": "the_who",
+      "available_unique": 94,
+      "target": 80,
+      "action": "trim",
+      "final_count": 80
+    }
+  ],
+  "csv_path": "data/manifest/canciones.csv"
+}

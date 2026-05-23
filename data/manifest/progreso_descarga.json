@@ -1,0 +1,13 @@
+{
+  "estado": "completado",
+  "bandas_total": 0,
+  "bandas_listas": 0,
+  "ok": 153,
+  "err": 2,
+  "skip": 631,
+  "mp3_total": 913,
+  "pendientes": 786,
+  "workers": 14,
+  "proc": 155,
+  "updated_at": "2026-05-18 21:25:31"
+}
